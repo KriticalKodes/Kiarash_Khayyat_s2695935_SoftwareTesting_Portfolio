@@ -38,4 +38,4 @@ jobs:
 
       - name: Container system dry run
         working-directory: "CW2 template/template"
-        run: ./dry_run.sh
+        run: bash dry_run.sh
